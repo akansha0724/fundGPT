@@ -1,0 +1,7 @@
+anthropic>=0.116
+scikit-learn>=1.5
+streamlit>=1.50
+pandas>=2.2
+# only needed to regenerate factsheets from the mutual_fund_analytics warehouse:
+SQLAlchemy>=2.0
+PyMySQL>=1.1
